@@ -1,6 +1,8 @@
 # Kersthuisje lasersnijden (3 mm hout)
 
-![3D voorbeeld](kersthuisje_3d.png)
+| In elkaar | Uit elkaar | Geverfd |
+|---|---|---|
+| ![in elkaar](huisje_in_elkaar.png) | ![uit elkaar](huisje_uit_elkaar.png) | ![geverfd](huisje_geverfd_kerst.png) |
 
 **Maten:** 40 × 50 mm grondvlak (gevel 40 mm breed, zijkant 50 mm lang). De muren zijn 40 mm hoog en de nok zit 24 mm hoger, dus het huisje is in totaal ongeveer 64 mm hoog (onder de 65 mm).
 Vier wanden en een zadeldak, geen vloer. Van binnen is het 34 × 44 mm, dus een LED-waxinelichtje (Ø 38 mm) past er niet onder. Neem een klein LED-lampje of mini-lichtje.
