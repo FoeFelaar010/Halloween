@@ -260,9 +260,9 @@ def maak_plaat(p, Sw, Sh, N=None):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dikte", type=float, default=3.0, help="houtdikte in mm (meet na!)")
-    ap.add_argument("--breedte", type=float, default=50.0)
+    ap.add_argument("--breedte", type=float, default=40.0)
     ap.add_argument("--diepte", type=float, default=50.0)
-    ap.add_argument("--wandhoogte", type=float, default=50.0)
+    ap.add_argument("--wandhoogte", type=float, default=40.0)
     ap.add_argument("--dakoverstek", type=float, default=3.0)
     ap.add_argument("--vingers-wand", type=int, default=5)
     ap.add_argument("--vingers-nok", type=int, default=4)
@@ -285,9 +285,15 @@ def main():
           f"hout per huisje {opp / 100:.0f} cm2")
 
     # 1 huisje, zo compact mogelijk
-    Uw = 2 * p.W + p.g + p.kerf + 1e-6
-    delen, h = beste_indeling(p, 1, Uw)
     r = 2.0
+    kandidaten = []
+    for Uw in sorted({2 * max(p.W, p.D, p.L) + p.g + p.kerf + 1e-6,
+                      2 * p.W + p.g + p.kerf + 1e-6,
+                      2 * p.D + p.g + p.kerf + 1e-6,
+                      p.W + p.D + p.g + p.kerf + 1e-6}):
+        delen, h = beste_indeling(p, 1, Uw)
+        kandidaten.append(((Uw + 2 * r) * (h + 2 * r), Uw, delen, h))
+    _, Uw, delen, h = min(kandidaten, key=lambda k: k[0])
     bw, bh = Uw + 2 * r, h + 2 * r
     open("kersthuisje_1x.svg", "w").write(svg(delen, bw, bh, r, r, p.kerf, "Kersthuisje 1x"))
     print(f"kersthuisje_1x.svg: {bw:.0f} x {bh:.0f} mm")

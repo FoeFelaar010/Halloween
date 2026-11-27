@@ -2,14 +2,14 @@
 
 ![3D voorbeeld](kersthuisje_3d.png)
 
-**Maten:** 50 × 50 mm grondvlak, ongeveer 79 mm hoog. Vier wanden en een zadeldak, geen vloer.
-De binnenruimte is 44 × 44 mm, dus een LED-waxinelichtje (Ø 38 mm) past eronder.
+**Maten:** 40 × 50 mm grondvlak (gevel 40 mm breed, zijkant 50 mm lang). De muren zijn 40 mm hoog en de nok zit 24 mm hoger, dus het huisje is in totaal ongeveer 64 mm hoog (onder de 65 mm).
+Vier wanden en een zadeldak, geen vloer. Van binnen is het 34 × 44 mm, dus een LED-waxinelichtje (Ø 38 mm) past er niet onder. Neem een klein LED-lampje of mini-lichtje.
 
 ## Bestanden
 | Bestand | Wat |
 |---|---|
-| `kersthuisje_1x.svg` | 1 huisje, 106 × 175 mm |
-| `kersthuisje_plaat_600x400_11x.svg` | 11 huisjes op een plaat van 600 × 400 mm |
+| `kersthuisje_1x.svg` | 1 huisje, 106 × 142 mm |
+| `kersthuisje_plaat_600x400_15x.svg` | 15 huisjes op een plaat van 600 × 400 mm |
 | `genereer_huisje.py` | maakt de bestanden opnieuw, met jouw houtdikte, kerf of plaatmaat |
 
 Snijlijnen zijn rood (#FF0000) met een lijndikte van 0,1 mm. Alles is snijden, er wordt niets gegraveerd.
@@ -23,7 +23,7 @@ Snijlijnen zijn rood (#FF0000) met een lijndikte van 0,1 mm. Alles is snijden, e
 - Geen vloer en bijna geen overstek: 3 mm bij de dakgoot en 0 mm voor en achter (het dak sluit gelijk af met de gevel).
 - Het dak staat op 45°. Daardoor staan de dakdelen haaks op elkaar en is de nok een gewone vingerverbinding. Je hebt dus geen extra nokbalk nodig.
 - Op de plaat worden de gevels om en om gelegd (punt omhoog, punt omlaag), zodat ze in elkaars ruimte passen.
-- Hout per huisje: ongeveer **146 cm²**.
+- Hout per huisje: ongeveer **108 cm²**.
 
 ## Bouwen (leerlingen)
 1. Schuif een **zijwand** in een **gevel**. De vingers grijpen in elkaar.
